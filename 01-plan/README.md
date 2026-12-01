@@ -4,6 +4,13 @@
 **Logo and one-page idea sheet:** [Open the visual game sheet](index.html).  
 **Audience/device:** Casual players around ages 10–16; desktop or tablet browser with keyboard, mouse, or touch.
 
+## Core play rules
+
+- A run starts in the center lane. Gates approach on a repeating center, left, right pattern, one gate per second.
+- Left/right moves change one lane at no cost; extra moves past the outer lane do nothing.
+- Jump spends 40 of 100 energy, lasts about 0.6 seconds, and starts only when grounded. If energy is below 40, show a clear blocked-jump message.
+- Energy recharges at 18 points per second while grounded, up to 100. A same-lane gate hit while grounded ends the run; a gate in another lane is safe.
+- Distance adds 10 meters per second. On collision, freeze the score and offer a restart that resets lane, energy, score, and gates.
 ## Eight studio jobs and how they connect
 
 | Job | Teammate | Responsibility and handoff |
@@ -46,4 +53,5 @@ Try the core choice on paper → make the five must-have features → test contr
 
 Weak spots: gate cues could be hard to read at speed; players might stay in one side lane; a blocked jump might feel unfair without warning.  
 **Chosen fix:** repeat the next-gate cue on the track and in a persistent label, then teach the choice on the opening screen. This makes hazards readable, losses more learnable, and gives art, code, and testing one shared target.
+
 
