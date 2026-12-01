@@ -26,6 +26,8 @@
 
 A design change to gate timing changes code pacing, how quickly art must read, sound cue timing, and QA expectations. If testing or support finds confusion, design updates the spec, art and code adjust it, then QA retests before release.
 
+**Team-plan adjustment for the chosen cue fix:** the next-gate cue is Must-have feature 2. Task 9 checks its readability before Task 12 freezes the build. If players miss the cue, Art increases its contrast and Code keeps the cue visible; Testing repeats Tasks 9–10, and the Producer delays release sign-off until those checks pass.
+
 ## Task board
 
 | Stage | Task | Owner | Done when |
@@ -53,5 +55,16 @@ Try the core choice on paper → make the five must-have features → test contr
 
 Weak spots: gate cues could be hard to read at speed; players might stay in one side lane; a blocked jump might feel unfair without warning.  
 **Chosen fix:** repeat the next-gate cue on the track and in a persistent label, then teach the choice on the opening screen. This makes hazards readable, losses more learnable, and gives art, code, and testing one shared target.
+## Storyboard timing and continuity
 
+The three picture panels form one 7-second sequence: **Shot 1 (0–2s, wide)** establishes the runner and center gate; **Shot 2 (2–5s, tracking)** follows the same center gate as it grows and the player moves left; **Shot 3 (5–7s, push-in)** shows side routes closing, the next center gate approaching, and the player jumping. The gate cue and energy meter are the visual feedback; the last panel ends with the runner clearing the obstacle and the meter lower. This sequence gives an animator shot order, approximate timing, camera framing, motion, continuity, and the intended result.
+
+## Standards evidence map
+
+| Indicator | Evidence in this plan |
+|---|---|
+| **DGD.3.3.3 — GDD components** | Visual pitch, controls and core rules, player profiles, comparisons, feature priorities, storyboard, jobs, and staged tasks are linked across the sheet and this board. |
+| **DGD.3.1.1 — Job interdependence** | The timing/cue example traces design changes through code, art, sound, testing, and producer release approval; Tasks 9–10 are repeated before Task 12 if needed. |
+| **DGD.3.1.2 — Idea through support** | The board covers try it, make it, test it, release it, and collecting support questions/bugs for a prioritized follow-up. |
+| **DGD.6.4.1 — Animated sequence** | The three ordered storyboard panels show 0–2s, 2–5s, and 5–7s timing, framing, motion, player choice, feedback, continuity, and visual result. |
 
